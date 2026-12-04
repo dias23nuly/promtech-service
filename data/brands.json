@@ -1,0 +1,65 @@
+{
+  "xcmg": [
+    "XCMG",
+    "https://www.xcmgglobal.com/",
+    "logo-xcmg.svg"
+  ],
+  "sany": [
+    "SANY",
+    "https://www.sanyglobal.com/",
+    "logo-sany.jpg"
+  ],
+  "liugong": [
+    "LiuGong",
+    "https://www.liugong.com/",
+    "logo-liugong.svg"
+  ],
+  "sdlg": [
+    "SDLG",
+    "https://sdlg.com/",
+    "logo-sdlg.png"
+  ],
+  "shantui": [
+    "Shantui",
+    "https://www.shantui.com/",
+    "logo-shantui.png"
+  ],
+  "zoomlion": [
+    "Zoomlion",
+    "https://www.zoomlion.com/",
+    "logo-zoomlion.png"
+  ],
+  "lonking": [
+    "Lonking",
+    "https://www.lonkinggroup.com/about/physical-layer.htm"
+  ],
+  "howo": [
+    "HOWO / SINOTRUK",
+    "https://en.sinotruk.com/"
+  ],
+  "shacman": [
+    "SHACMAN",
+    "https://www.shacman.com/",
+    "logo-shacman.png"
+  ],
+  "heli": [
+    "HELI",
+    "https://www.helichina.com/",
+    "logo-heli.png"
+  ],
+  "hangcha": [
+    "Hangcha",
+    "https://www.hcforklift.com/",
+    "logo-hangcha.svg"
+  ],
+  "sunward": [
+    "Sunward",
+    "https://sunward.eu/",
+    "logo-sunward.png"
+  ],
+  "dingli": [
+    "Dingli",
+    "https://www.cndingli.com/",
+    "logo-dingli.svg"
+  ]
+}

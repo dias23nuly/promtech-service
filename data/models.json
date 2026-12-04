@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sany-sy215c",
+    "brand": "sany",
+    "name": "SY215C",
+    "category": "excavators",
+    "image": "sany.jpg"
+  },
+  {
+    "id": "liugong-856h",
+    "brand": "liugong",
+    "name": "856H",
+    "category": "loaders",
+    "image": "856h.png",
+    "variant": "Tier 2 / Stage II"
+  },
+  {
+    "id": "sdlg-l956h-plus",
+    "brand": "sdlg",
+    "name": "L956H plus",
+    "category": "loaders",
+    "image": "l956.png"
+  },
+  {
+    "id": "shantui-sd22",
+    "brand": "shantui",
+    "name": "SD22",
+    "category": "dozers",
+    "image": "sd22.jpg",
+    "variant": "Стандартная комплектация"
+  },
+  {
+    "id": "xcmg-gr180",
+    "brand": "xcmg",
+    "name": "GR180",
+    "category": "graders",
+    "image": "gr180.png"
+  },
+  {
+    "id": "sany-srt95c",
+    "brand": "sany",
+    "name": "SRT95C",
+    "category": "mining",
+    "image": "mining.png"
+  },
+  {
+    "id": "shacman-f3000-6x4",
+    "brand": "shacman",
+    "name": "F3000 6×4",
+    "category": "dump",
+    "image": null,
+    "variant": "Самосвал · параметры двигателей указаны для серии F3000"
+  },
+  {
+    "id": "shacman-x3000-560hp",
+    "brand": "shacman",
+    "name": "X3000 560HP",
+    "category": "tractors",
+    "image": null,
+    "variant": "Тягач, выставочная версия для Анголы"
+  },
+  {
+    "id": "sany-stc250t5",
+    "brand": "sany",
+    "name": "STC250T5",
+    "category": "cranes",
+    "image": "crane.png"
+  },
+  {
+    "id": "sany-syg5230thb-370c-10",
+    "brand": "sany",
+    "name": "SYG5230THB 370C-10",
+    "category": "concrete",
+    "image": "pump.jpg"
+  },
+  {
+    "id": "hangcha-cpd30-xaj4-il",
+    "brand": "hangcha",
+    "name": "CPD30-XAJ4-IL",
+    "category": "warehouse",
+    "image": null
+  },
+  {
+    "id": "sany-sr155-c10",
+    "brand": "sany",
+    "name": "SR155-C10",
+    "category": "drilling",
+    "image": "drill.jpg"
+  },
+  {
+    "id": "sany-sy35u",
+    "brand": "sany",
+    "name": "SY35U",
+    "category": "compact",
+    "image": "compact.jpg",
+    "variant": "Stage III"
+  },
+  {
+    "id": "sunward-swe-35uf",
+    "brand": "sunward",
+    "name": "SWE 35UF",
+    "category": "compact",
+    "image": "swe35.png",
+    "variant": "EU Stage V"
+  },
+  {
+    "id": "dingli-jcpt1012ac",
+    "brand": "dingli",
+    "name": "JCPT1012AC",
+    "category": "platforms",
+    "image": "jcpt1012ac.png"
+  },
+  {
+    "id": "sany-srsc45e",
+    "brand": "sany",
+    "name": "SRSC45E",
+    "category": "handling",
+    "image": "reach.jpg"
+  },
+  {
+    "id": "sany-ssr120c-10s",
+    "brand": "sany",
+    "name": "SSR120C-10S",
+    "category": "road",
+    "variant": "Isuzu · Euro II",
+    "image": "roller.jpg"
+  }
+]
