@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 const root = process.argv[2] || 'dist';
+const basePath = process.env.SITE_BASE_PATH || '';
 const read = name => JSON.parse(readFileSync('data/'+name+'.json','utf8'));
 const models = read('models');
 const specs = read('specifications');
@@ -20,7 +21,9 @@ for (const file of pages) {
   assert.match(html,/lang="ru"/);
   for (const match of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     const url = new URL(match[1],'http://localhost');
-    const filePath = join(root,url.pathname.endsWith('/') ? url.pathname+'index.html' : url.pathname);
+    assert.ok(url.pathname.startsWith(basePath + '/'));
+    const path = url.pathname.slice(basePath.length);
+    const filePath = join(root,path.endsWith('/') ? path+'index.html' : path);
     assert.ok(existsSync(filePath) && statSync(filePath).size > 0,`${file} → ${url.pathname}`);
     references++;
   }
@@ -44,4 +47,5 @@ for (const file of Object.keys(media)) {
   if (file.endsWith('.svg')) assert.match(bytes.toString(),/<svg\b/);
 }
 console.log(`${pages.length} страниц, ${models.length} моделей, ${references} внутренних ссылок и ресурсов, ${Object.keys(media).length} медиафайлов.`);
+
 

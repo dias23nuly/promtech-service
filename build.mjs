@@ -11,6 +11,8 @@ const specs = read('specifications');
 const services = read('services');
 const media = read('media');
 const out = process.argv[2] || 'dist';
+const basePath = process.env.SITE_BASE_PATH || '';
+if (basePath && !/^\/[a-zA-Z0-9._-]+$/.test(basePath)) throw new Error('Invalid SITE_BASE_PATH');
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const link = (url, label, cls = '') => `<a class="${cls}" href="${esc(url)}">${esc(label)}</a>`;
 const button = (url, label) => link(url, label, 'button');
@@ -27,7 +29,7 @@ const section = (label, title, content, cls = '') => `<section class="section ${
 const write = (path, html) => {
   const target = join(out, path, 'index.html');
   mkdirSync(dirname(target), { recursive: true });
-  writeFileSync(target, html);
+  writeFileSync(target, html.replace(/\b(href|src)="\/(?!\/)/g, (_, attribute) => attribute + '="' + basePath + '/'));
 };
 const nav = [['/services/','Услуги'],['/catalog/','Каталог'],['/catalog/brands/','Бренды'],['/contacts/','Контакты']];
 const homeLogo = '<a class="logo" href="/"><span class="mark" aria-hidden="true"></span><span>ПромТех <b>Сервис</b></span></a>';
@@ -103,4 +105,5 @@ for (const file of ['style.css','app.js']) copyFileSync('public/'+file,join(out,
 mkdirSync(join(out,'media'),{recursive:true});
 for (const file of Object.keys(media)) copyFileSync('media/'+file,join(out,'media',file));
 console.log('Собраны страницы каталога, брендов и услуг в ' + out);
+
 
